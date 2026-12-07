@@ -1,0 +1,19 @@
+﻿global:
+  scrape_interval: 5s
+
+scrape_configs:
+  - job_name: "scaleurl-backend-1"
+    static_configs:
+      - targets: ["backend-1:8000"]
+
+  - job_name: "scaleurl-backend-2"
+    static_configs:
+      - targets: ["backend-2:8000"]
+
+  - job_name: "scaleurl-backend-3"
+    static_configs:
+      - targets: ["backend-3:8000"]
+
+  - job_name: "scaleurl-cadvisor"
+    static_configs:
+      - targets: ["cadvisor:8080"]
